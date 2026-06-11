@@ -1,0 +1,54 @@
+[
+    {
+        "name": "Bob",
+        "age": "22",
+        "hobbies": [
+            "play piano",
+            "play soccer"
+        ],
+        "addres": {
+            "street": "Narciso 1",
+            "city": "CDMX",
+            "country": "Mexico"
+        }
+    },
+    {
+        "name": "Andy",
+        "age": "25",
+        "hobbies": [
+            "play piano",
+            "read books"
+        ],
+        "addres": {
+            "street": "Narciso 2",
+            "city": "CDMX",
+            "country": "Mexico"
+        }
+    },
+    {
+        "name": "Fred",
+        "age": "21",
+        "hobbies": [
+            "play piano",
+            "paint walls"
+        ],
+        "addres": {
+            "street": "Narciso 3",
+            "city": "CDMX",
+            "country": "Mexico"
+        }
+    },
+    {
+        "name": "Fred",
+        "age": "21",
+        "hobbies": [
+            "play piano",
+            "paint walls"
+        ],
+        "addres": {
+            "street": "Narciso 3",
+            "city": "CDMX",
+            "country": "Mexico"
+        }
+    }
+]
